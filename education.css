@@ -1,0 +1,52 @@
+.navbar{
+    display: inline-block;
+}
+
+.navbar-list{
+    list-style:none;
+    display: flex;
+    gap: 20px;
+    padding-left: 10px;
+    padding-top: 1px;
+}
+
+.navbar-link{
+    text-decoration: none;
+    color: black;
+    font-weight: 400;
+}
+
+
+.main-head{
+    text-align: center;
+    padding: 3px;
+    font-size: 30px;
+    color: red;
+}
+
+
+
+.edu-box h2{
+    text-decoration: underline;
+}
+
+.edu-box {
+  display: flex;
+  align-items: center;      /* vertical alignment */
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.edu-box > div {
+  flex: 1;                  /* equal width columns */
+}
+
+.edu-box img {
+  width: 100%;              /* same width */
+  max-width: 400px;         /* control size */
+  height: 250px;            /* same height */
+  object-fit: cover;        /* prevent distortion */
+  border-radius: 10px;
+  margin-right: 0;
+}

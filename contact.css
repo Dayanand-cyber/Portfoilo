@@ -1,0 +1,45 @@
+.navbar{
+    display: inline-block;
+}
+
+.navbar-list{
+    list-style:none;
+    display: flex;
+    gap: 20px;
+    padding-left: 10px;
+    padding-top: 1px;
+}
+
+.navbar-link{
+    text-decoration: none;
+    color: black;
+    font-weight: 400;
+}
+
+.contact-box{
+
+    width: 100%;
+    display: flex;
+}
+.contact-desc{
+    text-align: center;
+}
+.contact-box img{
+    width: 40%;
+    object-fit: fill;
+    padding: 3%;
+}
+
+.contact-head{
+    text-align: center;
+    font-size: 30px;
+    padding: 3%;
+}
+
+.contact-list{
+    list-style: none;
+    font-size: 20px;
+    padding: 12px;
+    margin-top: 100px;
+    margin-left: 50px;
+}
